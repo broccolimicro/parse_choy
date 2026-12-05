@@ -35,6 +35,7 @@ template <typename expression>
 struct declaration_t : parse::syntax {
 	using variable=parse_choy::variable_t<expression>;
 	using declaration=parse_choy::declaration_t<expression>;
+	using type_name=parse_choy::type_name_t<expression>;
 
 	type_name type;
 	vector<variable> name;

@@ -11,10 +11,13 @@ namespace parse_choy {
 
 struct function_decl : parse::syntax {
 	using declaration=parse_choy::declaration_t<expression>;
+	using type_name=parse_choy::type_name_t<expression>;
 
 	function_decl();
 	function_decl(tokenizer &tokens, std::any data=std::any());
 	~function_decl();
+
+	vector<declaration> params;
 
 	string name;
 	string recv;

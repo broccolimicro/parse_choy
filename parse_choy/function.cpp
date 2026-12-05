@@ -135,12 +135,7 @@ void function::register_syntax(tokenizer &tokens, const parse::registry *registr
 		signature::register_syntax(tokens);
 		function_decl::register_syntax(tokens);
 		if (registry != nullptr) {
-			for (std::string name : registry->getParserIndex()) {
-				const parse::factory *lang = registry->getParser(name);
-				if (lang != nullptr) {
-					lang->register_syntax(tokens);
-				}
-			}
+			registry->register_syntax(tokens);
 		} else {
 			tokens.internal("parsing registry not loaded", __FILE__, __LINE__);
 		}

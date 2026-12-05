@@ -11,6 +11,8 @@
 namespace parse_choy {
 
 struct signature : parse::syntax {
+	using type_name=parse_choy::type_name_t<expression>;
+
 	signature();
 	signature(tokenizer &tokens, std::any data=std::any());
 	~signature();

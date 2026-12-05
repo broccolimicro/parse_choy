@@ -12,6 +12,7 @@ namespace parse_choy {
 
 struct prototype : parse::syntax {
 	using declaration=parse_choy::declaration_t<expression>;
+	using type_name=parse_choy::type_name_t<expression>;
 
 	prototype();
 	prototype(tokenizer &tokens, std::any data=std::any());

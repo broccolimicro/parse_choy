@@ -17,6 +17,7 @@ namespace parse_choy {
 // 2. Functional
 struct function : parse::syntax {
 	using declaration=parse_choy::declaration_t<expression>;
+	using type_name=parse_choy::type_name_t<expression>;
 
 	function();
 	function(tokenizer &tokens, std::any data=std::any());

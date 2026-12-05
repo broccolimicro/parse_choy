@@ -40,6 +40,41 @@ void function_decl::parse(tokenizer &tokens, std::any data) {
 	tokens.increment(true);
 	tokens.expect<parse::instance>();
 
+	tokens.increment(false);
+	tokens.expect("[");
+
+	if (tokens.decrement(__FILE__, __LINE__)) {
+		tokens.increment(true);
+		tokens.expect("]");
+
+		tokens.increment(true);
+		tokens.expect<declaration>();
+		if (tokens.decrement(__FILE__, __LINE__)) {
+			params.push_back(declaration(tokens, data));
+
+			tokens.increment(false);
+			tokens.expect(";");
+
+			while (tokens.decrement(__FILE__, __LINE__)) {
+				tokens.next();
+
+				tokens.increment(true);
+				tokens.expect<declaration>();
+
+				if (tokens.decrement(__FILE__, __LINE__)) {
+					params.push_back(declaration(tokens, data));
+				}
+
+				tokens.increment(false);
+				tokens.expect(";");
+			}
+		}
+
+		if (tokens.decrement(__FILE__, __LINE__)) {
+			tokens.next();
+		}
+	}
+
 	// name of function
 	if (tokens.decrement(__FILE__, __LINE__)) {
 		name = tokens.next();
