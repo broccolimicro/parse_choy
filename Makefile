@@ -1,4 +1,4 @@
-NAME          = parse_choy
+NAME          = parse_bok
 DEPEND        = parse_expression parse common
 TEST_DEPEND   = parse_expression parse common
 

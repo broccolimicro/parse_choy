@@ -8,11 +8,11 @@
 #include "type_name.h"
 #include "expression.h"
 
-namespace parse_choy {
+namespace parse_bok {
 
 struct prototype : parse::syntax {
-	using declaration=parse_choy::declaration_t<expression>;
-	using type_name=parse_choy::type_name_t<expression>;
+	using declaration=parse_bok::declaration_t<expression>;
+	using type_name=parse_bok::type_name_t<expression>;
 
 	prototype();
 	prototype(tokenizer &tokens, std::any data=std::any());

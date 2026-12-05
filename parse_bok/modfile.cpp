@@ -5,17 +5,17 @@
 #include <parse/default/white_space.h>
 #include <parse/default/new_line.h>
 
-namespace parse_choy
+namespace parse_bok
 {
 
 modfile::modfile()
 {
-	debug_name = "choy_modfile";
+	debug_name = "bok_modfile";
 }
 
 modfile::modfile(tokenizer &tokens, std::any data)
 {
-	debug_name = "choy_modfile";
+	debug_name = "bok_modfile";
 	parse(tokens, data);
 }
 

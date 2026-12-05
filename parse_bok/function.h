@@ -10,14 +10,14 @@
 
 #include <memory>
 
-namespace parse_choy {
+namespace parse_bok {
 
 // This represent **desired behaviors**
 // 1. Behavioral
 // 2. Functional
 struct function : parse::syntax {
-	using declaration=parse_choy::declaration_t<expression>;
-	using type_name=parse_choy::type_name_t<expression>;
+	using declaration=parse_bok::declaration_t<expression>;
+	using type_name=parse_bok::type_name_t<expression>;
 
 	function();
 	function(tokenizer &tokens, std::any data=std::any());

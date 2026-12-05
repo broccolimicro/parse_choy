@@ -6,14 +6,14 @@
 #include <parse/default/white_space.h>
 #include <parse/default/new_line.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 type_signature::type_signature() {
-	debug_name = "choy_type_signature";
+	debug_name = "bok_type_signature";
 }
 
 type_signature::type_signature(tokenizer &tokens, std::any data) {
-	debug_name = "choy_type_signature";
+	debug_name = "bok_type_signature";
 	parse(tokens, data);
 }
 

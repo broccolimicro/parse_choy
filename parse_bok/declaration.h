@@ -9,11 +9,11 @@
 #include <parse/default/new_line.h>
 #include "type_name.h"
 
-namespace parse_choy {
+namespace parse_bok {
 
 template <typename expression>
 struct variable_t {
-	using variable=parse_choy::variable_t<expression>;
+	using variable=parse_bok::variable_t<expression>;
 
 	string name;
 	vector<expression> size;
@@ -33,20 +33,20 @@ struct variable_t {
 
 template <typename expression>
 struct declaration_t : parse::syntax {
-	using variable=parse_choy::variable_t<expression>;
-	using declaration=parse_choy::declaration_t<expression>;
-	using type_name=parse_choy::type_name_t<expression>;
+	using variable=parse_bok::variable_t<expression>;
+	using declaration=parse_bok::declaration_t<expression>;
+	using type_name=parse_bok::type_name_t<expression>;
 
 	type_name type;
 	vector<variable> name;
 	vector<expression> reset;
 
 	declaration_t() {
-		debug_name = "choy_declaration";
+		debug_name = "bok_declaration";
 	}
 
 	declaration_t(tokenizer &tokens, std::any data=std::any()) {
-		debug_name = "choy_declaration";
+		debug_name = "bok_declaration";
 		parse(tokens, data);
 	}
 

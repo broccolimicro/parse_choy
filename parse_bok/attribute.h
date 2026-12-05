@@ -3,7 +3,7 @@
 #include <parse/parse.h>
 #include <parse/syntax.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 struct attribute : parse::syntax
 {

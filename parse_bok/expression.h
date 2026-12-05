@@ -7,7 +7,7 @@
 #include <parse/wrapper.h>
 #include "type_name.h"
 
-namespace parse_choy {
+namespace parse_bok {
 
 parse_expression::config makeExprConfig();
 parse_expression::config makeCompConfig();

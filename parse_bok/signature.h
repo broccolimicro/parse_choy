@@ -8,10 +8,10 @@
 #include "type_signature.h"
 #include "expression.h"
 
-namespace parse_choy {
+namespace parse_bok {
 
 struct signature : parse::syntax {
-	using type_name=parse_choy::type_name_t<expression>;
+	using type_name=parse_bok::type_name_t<expression>;
 
 	signature();
 	signature(tokenizer &tokens, std::any data=std::any());

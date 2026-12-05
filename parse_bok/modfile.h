@@ -5,7 +5,7 @@
 #include "require.h"
 #include "attribute.h"
 
-namespace parse_choy
+namespace parse_bok
 {
 
 struct modfile : parse::syntax {

@@ -5,14 +5,14 @@
 #include <parse/default/white_space.h>
 #include <parse/default/new_line.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 include_list::include_list() {
-	debug_name = "choy_include_list";
+	debug_name = "bok_include_list";
 }
 
 include_list::include_list(tokenizer &tokens, std::any data) {
-	debug_name = "choy_include_list";
+	debug_name = "bok_include_list";
 	parse(tokens, data);
 }
 

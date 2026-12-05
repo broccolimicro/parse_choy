@@ -5,14 +5,14 @@
 #include <parse/default/white_space.h>
 #include <parse/default/new_line.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 function_decl::function_decl() {
-	debug_name = "choy_function_decl";
+	debug_name = "bok_function_decl";
 }
 
 function_decl::function_decl(tokenizer &tokens, std::any data) {
-	debug_name = "choy_function_decl";
+	debug_name = "bok_function_decl";
 	parse(tokens, data);
 }
 

@@ -6,15 +6,15 @@
 #include <parse/default/white_space.h>
 #include <parse/default/new_line.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 signature::signature() {
-	debug_name = "choy_signature";
+	debug_name = "bok_signature";
 	qualified = false;
 }
 
 signature::signature(tokenizer &tokens, std::any data) {
-	debug_name = "choy_signature";
+	debug_name = "bok_signature";
 	qualified = false;
 	parse(tokens, data);
 }

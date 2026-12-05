@@ -4,7 +4,7 @@
 #include <parse/syntax.h>
 #include "include.h"
 
-namespace parse_choy
+namespace parse_bok
 {
 
 struct include_list : parse::syntax

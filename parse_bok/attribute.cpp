@@ -6,14 +6,14 @@
 #include <parse/default/white_space.h>
 #include <parse/default/new_line.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 attribute::attribute() {
-	debug_name = "choy_attribute";
+	debug_name = "bok_attribute";
 }
 
 attribute::attribute(tokenizer &tokens, std::any data) {
-	debug_name = "choy_attribute";
+	debug_name = "bok_attribute";
 	parse(tokens, data);
 }
 

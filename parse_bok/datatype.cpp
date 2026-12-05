@@ -5,14 +5,14 @@
 #include <parse/default/white_space.h>
 #include <parse/default/new_line.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 datatype::datatype() {
-	debug_name = "choy_datatype";
+	debug_name = "bok_datatype";
 }
 
 datatype::datatype(tokenizer &tokens, std::any data) {
-	debug_name = "choy_datatype";
+	debug_name = "bok_datatype";
 	parse(tokens, data);
 }
 

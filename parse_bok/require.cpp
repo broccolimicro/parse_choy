@@ -6,14 +6,14 @@
 #include <parse/default/white_space.h>
 #include <parse/default/new_line.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 require::require() {
-	debug_name = "choy_require";
+	debug_name = "bok_require";
 }
 
 require::require(tokenizer &tokens, std::any data) {
-	debug_name = "choy_require";
+	debug_name = "bok_require";
 	parse(tokens, data);
 }
 

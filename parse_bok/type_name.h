@@ -7,7 +7,7 @@
 #include <parse/default/symbol.h>
 #include <parse/default/number.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 template <typename expression>
 struct type_name_t : parse::syntax {
@@ -16,11 +16,11 @@ struct type_name_t : parse::syntax {
 	vector<expression> params;
 
 	type_name_t() {
-		debug_name = "choy_typename";
+		debug_name = "bok_typename";
 	}
 
 	type_name_t(tokenizer &tokens, std::any data={}) {
-		debug_name = "choy_typename";
+		debug_name = "bok_typename";
 		parse(tokens, data);
 	}
 

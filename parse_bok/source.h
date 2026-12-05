@@ -5,7 +5,7 @@
 #include "function.h"
 #include "datatype.h"
 
-namespace parse_choy
+namespace parse_bok
 {
 
 struct source : parse::syntax

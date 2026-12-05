@@ -1,4 +1,4 @@
-# parse_choy
+# parse_bok
 
 A library for parsing variable names and saving them in a variable space
 

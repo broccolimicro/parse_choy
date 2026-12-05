@@ -6,14 +6,14 @@
 #include <parse/default/white_space.h>
 #include <parse/default/new_line.h>
 
-namespace parse_choy {
+namespace parse_bok {
 
 prototype::prototype() {
-	debug_name = "choy_prototype";
+	debug_name = "bok_prototype";
 }
 
 prototype::prototype(tokenizer &tokens, std::any data) {
-	debug_name = "choy_prototype";
+	debug_name = "bok_prototype";
 	parse(tokens, data);
 }
 
